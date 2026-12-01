@@ -1,12 +1,15 @@
+
 buildscript {
     repositories {
-        jcenter()
+        gradlePluginPortal()
+        mavenCentral()
     }
 
     dependencies {
         classpath 'com.github.jengelman.gradle.plugins:shadow:5.2.0'
     }
 }
+
 
 group 'io.github.battlepass'
 version '3.10'
